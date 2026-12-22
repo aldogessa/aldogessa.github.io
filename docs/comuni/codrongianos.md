@@ -357,6 +357,10 @@ E' possibile caricare file esterni alle mappe, in formato KML, GPX e GeoJSON, pe
 ## Approfondimenti e News
 Di seguito sono documentate le novità che riguardano le mappe, gli aggiornamenti del sistema nonchè ulteriori indicazioni e precisazioni che riguardano l'utilizzo:
 
+### 22/12/2026 - Ortofoto AGEA-RAS 2025
+La regione ha reso disponibile in consultazione l'Ortofoto regionale aggiornata al 2025. L'Ortofoto è stata connessa in WMS ed è disponibile tra le mappe di base.
+<br>
+
 ### 23/09/2026 - Aggiornamento cartografia catastale
 La cartografia catastale è stata aggiornata alla data del 23/09/2026.
 <br>
