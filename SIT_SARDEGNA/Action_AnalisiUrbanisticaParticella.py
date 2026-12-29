@@ -13,6 +13,7 @@ Anno: 2026
 ===============================================================================
 SIT QGIS REGIONE SARDEGNA - ACTION ANALISI URBANISTICA PARTICELLA
 (Layer Archivio Particelle, Particelle Finder WFS e Local)
+Da salvare anche nel file di stile Particelle_WFS.qml (cartella stili)
 Sfrutta il motore delle intersezioni AGis_IntersectionEngine.py
 29.12.2026
 ===============================================================================
