@@ -1,2 +1,3 @@
 ### RACCOLTA AZIONI PYTHON PROGETTO QGIS - SIT VINCOLI SOVRACOMUNALI REGIONE SARDEGNA.
-Raccolta delle azioni python del SIT QGIS Regione Sardegna
+Le azioni e le automazioni funzionano solo se i layer tematici hanno la struttura preconfigurata:   
+jjjj
