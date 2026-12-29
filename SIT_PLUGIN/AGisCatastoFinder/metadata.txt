@@ -1,0 +1,10 @@
+[general]
+name=AGis Catasto Finder
+description=Ricerca particelle catastali tramite WFS AE con indice CSV locale
+version=6.0
+qgisMinimumVersion=3.10
+author=Aldo Gessa (AGis)
+email=
+about=Plugin per ricerca particelle catastali tramite indice locale dei fogli e WFS Agenzia Entrate.
+category=Vector
+icon=icon.png
