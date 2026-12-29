@@ -14,6 +14,7 @@ Anno: 2026
 SIT QGIS REGIONE SARDEGNA - ACTION REPORT PARTICELLE SELEZIONATE
 (Layer Archivio Particelle, Particelle Finder WFS e Local)
 Sfrutta il motore delle intersezioni AGis_IntersectionEngine.py
+Da salvare anche nel file di stile Particelle_WFS.qml (cartella stili)
 29.12.2026
 ===============================================================================
 """
