@@ -1,0 +1,12 @@
+[general]
+name=AGis Tutorial
+qgisMinimumVersion=3.40
+description=Barra strumenti AGis per aprire la playlist dei tutorial QGIS su YouTube.
+version=1.0.0
+author=AGis - Aldo Gessa
+email=
+about=Un pulsante nella barra strumenti di QGIS apre la playlist YouTube dei tutorial AGis nel browser predefinito. La barra strumenti può essere trascinata e riposizionata nell'interfaccia di QGIS.
+category=Plugins
+icon=icon.svg
+experimental=False
+deprecated=False
