@@ -1,0 +1,13 @@
+[general]
+name=Copia Action da Layer
+description=Copia le Action da un layer QGIS a un altro layer
+version=1.0.0
+qgisMinimumVersion=3.28
+author=AGis - Aldo Gessa
+email=
+repository=
+homepage=
+category=Vector
+experimental=False
+deprecated=False
+icon=icon.png
