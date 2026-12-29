@@ -1,0 +1,3 @@
+TITOLO=Supporto e formazione GIS
+DESCRIZIONE=Guide e video per utilizzare il progetto QGIS.
+PLAYLIST=https://www.youtube.com/playlist?list=PLVE53eKFS6Vw
