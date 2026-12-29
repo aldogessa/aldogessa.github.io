@@ -4,7 +4,7 @@ Layer tematici derivati dal geoportale regionale.
 Azioni e automazioni personalizzate progettate sulla struttura normalizzata dei layer tematici (vedi struttura di esempio).   
 Versione stabile al 29.12.2026.   
 QGIS 3.44.15.   
-Supporto Geopakage.
+Supporto Geopakage.   
 Struttura organizzazione dati di supporto:   
 - Home progetto
   - media
