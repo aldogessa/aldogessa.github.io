@@ -1,0 +1,13 @@
+[general]
+name=AGis FinderLocal
+description=Ricerca e acquisizione locale di particelle catastali da archivio GML.
+about=AGis FinderLocal - Strumento autonomo per la ricerca di particelle catastali nell'archivio regionale locale.
+version=0.2.0
+author=Aldo Gessa
+email=
+qgisMinimumVersion=3.10
+qgisMaximumVersion=3.99
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
